@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ring_001",
+    "name": "Solitaire Diamond Gold",
+    "category": "Engagement",
+    "price": 1250,
+    "modelPath": "/models/rings/ring_001.glb",
+    "thumbnail": "/textures/thumbnails/ring_001.png",
+    "innerDiameterMm": 17.96,
+    "material": "18K Yellow Gold"
+  },
+  {
+    "id": "ring_002",
+    "name": "Platinum Classic Band",
+    "category": "Wedding",
+    "price": 850,
+    "modelPath": "/models/rings/ring_002.glb",
+    "thumbnail": "/textures/thumbnails/ring_002.png",
+    "innerDiameterMm": 17.5,
+    "material": "950 Platinum"
+  },
+  {
+    "id": "ring_003",
+    "name": "Emerald Cut Halo",
+    "category": "Fine Jewelry",
+    "price": 2100,
+    "modelPath": "/models/rings/ring_003.glb",
+    "thumbnail": "/textures/thumbnails/ring_003.png",
+    "innerDiameterMm": 16.8,
+    "material": "18K White Gold"
+  },
+  {
+    "id": "ring_004",
+    "name": "Rose Gold Wave Band",
+    "category": "Fashion",
+    "price": 620,
+    "modelPath": "/models/rings/ring_004.glb",
+    "thumbnail": "/textures/thumbnails/ring_004.png",
+    "innerDiameterMm": 17.2,
+    "material": "14K Rose Gold"
+  },
+  {
+    "id": "ring_005",
+    "name": "Sapphire Royal Crown",
+    "category": "Vintage",
+    "price": 3400,
+    "modelPath": "/models/rings/ring_005.glb",
+    "thumbnail": "/textures/thumbnails/ring_005.png",
+    "innerDiameterMm": 17.0,
+    "material": "18K Yellow Gold"
+  },
+  {
+    "id": "ring_006",
+    "name": "Pavé Diamond Eternity",
+    "category": "Eternity",
+    "price": 1890,
+    "modelPath": "/models/rings/ring_006.glb",
+    "thumbnail": "/textures/thumbnails/ring_006.png",
+    "innerDiameterMm": 16.5,
+    "material": "18K White Gold"
+  },
+  {
+    "id": "ring_007",
+    "name": "Vintage Filigree Opal",
+    "category": "Vintage",
+    "price": 1150,
+    "modelPath": "/models/rings/ring_007.glb",
+    "thumbnail": "/textures/thumbnails/ring_007.png",
+    "innerDiameterMm": 17.1,
+    "material": "14K Yellow Gold"
+  },
+  {
+    "id": "ring_008",
+    "name": "Black Diamond Signet",
+    "category": "Signet",
+    "price": 1450,
+    "modelPath": "/models/rings/ring_008.glb",
+    "thumbnail": "/textures/thumbnails/ring_008.png",
+    "innerDiameterMm": 18.0,
+    "material": "Blackened Sterling Silver"
+  },
+  {
+    "id": "ring_009",
+    "name": "Ruby Target Art Deco",
+    "category": "Art Deco",
+    "price": 2800,
+    "modelPath": "/models/rings/ring_009.glb",
+    "thumbnail": "/textures/thumbnails/ring_009.png",
+    "innerDiameterMm": 16.9,
+    "material": "18K Platinum & Gold"
+  },
+  {
+    "id": "ring_010",
+    "name": "Minimalist Gold Twist",
+    "category": "Everyday",
+    "price": 450,
+    "modelPath": "/models/rings/ring_010.glb",
+    "thumbnail": "/textures/thumbnails/ring_010.png",
+    "innerDiameterMm": 17.0,
+    "material": "14K Yellow Gold"
+  }
+]

@@ -1,0 +1,243 @@
+/* ─── Premium Glassmorphism & Gold Theme ─────────────────────────────────────── */
+:root {
+  --bg-dark: #0a0a0c;
+  --panel-bg: rgba(18, 18, 24, 0.75);
+  --panel-border: rgba(255, 215, 0, 0.15);
+  --gold-accent: #d4af37;
+  --gold-hover: #f3e5ab;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --font-family: 'Inter', sans-serif;
+  --font-heading: 'Playfair Display', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* ─── Main App Grid ────────────────────────────────────────────────────────── */
+.app-container {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Viewport / Video Canvas Container */
+.viewport-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #050508;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+/* Aspect-ratio fitted video box — prevents zoom/crop */
+.video-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.camera-feed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  transform: scaleX(-1); /* Mirror camera for natural selfie feel */
+}
+
+.webgl-canvas,
+.overlay-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.webgl-canvas {
+  z-index: 10;
+}
+
+.overlay-canvas {
+  z-index: 20;
+  transform: scaleX(-1); /* Mirror debug skeleton overlay to match camera */
+}
+
+/* Top Floating Bar / Header */
+.top-bar {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  background: var(--panel-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--panel-border);
+  border-radius: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.brand-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--gold-accent);
+  letter-spacing: 0.5px;
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.status-badge.tracking {
+  background: rgba(52, 211, 153, 0.2);
+  color: #34d399;
+}
+
+/* ─── Control Panel Sidebar ─────────────────────────────────────────────────── */
+.sidebar-panel {
+  display: flex;
+  flex-direction: column;
+  background: var(--panel-bg);
+  backdrop-filter: blur(16px);
+  border-left: 1px solid var(--panel-border);
+  padding: 24px;
+  z-index: 30;
+  overflow-y: auto;
+  gap: 24px;
+}
+
+.panel-section-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--gold-accent);
+  margin-bottom: 12px;
+}
+
+/* Ring Collection Cards */
+.ring-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.ring-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ring-card:hover {
+  background: rgba(212, 175, 55, 0.08);
+  border-color: var(--gold-accent);
+  transform: translateY(-2px);
+}
+
+.ring-card.selected {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: var(--gold-accent);
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.25);
+}
+
+.ring-card-name {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 6px;
+}
+
+.ring-card-price {
+  font-size: 0.75rem;
+  color: var(--gold-accent);
+  margin-top: 2px;
+}
+
+/* Slider Controls */
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.control-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+input[type="range"] {
+  accent-color: var(--gold-accent);
+  cursor: pointer;
+}
+
+/* Toggle Switches */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .app-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+  }
+
+  .sidebar-panel {
+    max-height: 40vh;
+    border-left: none;
+    border-top: 1px solid var(--panel-border);
+    border-radius: 20px 20px 0 0;
+  }
+}
